@@ -1,0 +1,13 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which is the plan used to instantiate SAP Cloud Application Hub?
+
+###Match
+@stored-in-ims
+[ ] standard
+[ ] application
+[ ] service
+[VALIDATE_1]
